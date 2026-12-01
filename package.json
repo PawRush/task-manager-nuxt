@@ -1,0 +1,23 @@
+{
+  "name": "task-manager-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@nuxthub/core": "^0.10.13",
+    "drizzle-kit": "^0.31.11",
+    "drizzle-orm": "^0.45.4",
+    "nuxt": "^4.7.0",
+    "nuxt-auth-utils": "^0.6.2",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3",
+    "zod": "^4.6.7"
+  }
+}
